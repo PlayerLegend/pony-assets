@@ -1,0 +1,1 @@
+Assets are licensed under CC-BY-SA-4.0. Code is licensed under the GPL-v3.0.
